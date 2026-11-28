@@ -144,7 +144,7 @@ A Visual Studio installation with the C++ desktop development workload is recomm
 Clone the repository:
 
 ```bash
-git clone https://github.com/ghostyx1337/WiiUDecompiler.git
+git clone https://github.com/Destroyer544/wiiu-decompiler.git
 cd WiiUDecompiler
 ```
 
